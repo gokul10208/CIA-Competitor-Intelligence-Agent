@@ -32,7 +32,8 @@ CIA 2.0 is an AI-powered competitive intelligence app built with Streamlit and G
 1. Clone the repository:
 
    ```
-   git clone https://github.com/gokul10208/desktop-tutorial
+  git clone https://github.com/gokul10208/CIA-Competitor-Intelligence-Agent
+  cd CIA-Competitor-Intelligence-Agent
    ```
 
 2. Install the dependencies:
